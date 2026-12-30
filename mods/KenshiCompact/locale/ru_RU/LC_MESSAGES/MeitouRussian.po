@@ -1,0 +1,13 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Character editor (with Shift)"
+msgstr "Редактор персонажей (с Shift)"
+
+msgid "Shift+/ opens the character editor"
+msgstr "Shift+/открывает редактор персонажей"
+
+msgid "Edit the selected character's look in play (not in combat mode)."
+msgstr "Редактировать внешний вид выбранного персонажа в игре (не в боевом режиме)."

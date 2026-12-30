@@ -17,6 +17,7 @@ public sealed class KenshiCompactMod : IMod
 
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         context.AddSettings(Settings);
         _interface = context.Interface;
         context.AddKeyAction("editor", "Character editor (with Shift)", Pressed, Key.Slash);
